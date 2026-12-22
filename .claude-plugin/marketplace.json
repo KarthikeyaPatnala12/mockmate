@@ -1,0 +1,7 @@
+{
+  "name": "mockmate",
+  "owner": { "name": "MockMate" },
+  "plugins": [
+    { "name": "mockmate", "source": "./", "description": "Mock interviews from reported questions, with feedback and supporting interview tools." }
+  ]
+}
