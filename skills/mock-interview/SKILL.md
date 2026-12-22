@@ -83,4 +83,4 @@ You usually cannot see how much of the person's usage limit is left, so do not c
 - Do not interrupt a mock interview for this unless they mention a limit.
 
 ## Voice
-If the user asks for voice mode, tell them to start it from the voice button in the Claude app, if their version has one, or to use their device's dictation. This skill cannot switch on the microphone. Start the interview either way.
+If the user asks for voice mode, tell them to start it from the voice button in their AI app, if it has one, or to use their device's dictation. This skill cannot switch on the microphone. Start the interview either way.
