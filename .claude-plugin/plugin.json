@@ -1,6 +1,9 @@
 {
   "name": "mockmate",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "description": "Mock interviews built from questions candidates report being asked, with feedback and stronger sample answers.",
-  "license": "MIT"
+  "license": "MIT",
+  "author": {
+    "name": "KarthikeyaPatnala12"
+  }
 }

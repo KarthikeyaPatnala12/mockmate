@@ -1,7 +1,13 @@
 {
   "name": "mockmate",
-  "owner": { "name": "MockMate" },
+  "owner": {
+    "name": "KarthikeyaPatnala12"
+  },
   "plugins": [
-    { "name": "mockmate", "source": "./", "description": "Mock interviews from reported questions, with feedback and supporting interview tools." }
+    {
+      "name": "mockmate",
+      "source": "./",
+      "description": "Mock interviews from reported questions, with feedback and supporting interview tools."
+    }
   ]
 }
