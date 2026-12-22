@@ -1,6 +1,6 @@
 # MockMate
 
-Practise job interviews with Claude or ChatGPT. Send a job post or name a role: MockMate looks for questions candidates report, interviews you one question at a time, says whether it would hire you, and scores your answers.
+Practise job interviews with Claude, ChatGPT or Gemini. Send a job post or name a role: MockMate looks for questions candidates report, interviews you one question at a time, says whether it would hire you, and scores your answers.
 
 ## Quick install
 
@@ -23,6 +23,8 @@ Practise job interviews with Claude or ChatGPT. Send a job post or name a role: 
 If the upload is refused, unzip it and upload a ZIP of the `skills/mock-interview` folder as a skill.
 
 **ChatGPT:** see [chatgpt/README.md](chatgpt/README.md).
+
+**Gemini:** see [gemini/README.md](gemini/README.md).
 
 **Other AI tools:** attach [`mockmate-any-ai.md`](mockmate-any-ai.md) and type "Follow the instructions in this file."
 
