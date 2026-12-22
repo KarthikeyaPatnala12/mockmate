@@ -37,4 +37,4 @@ Story bank, resume questions, drills, optional English practice, debriefs, salar
 - Web search and voice depend on your app and plan.
 - The verdict is a practice judgement, not a prediction.
 
-Credits: see [NOTICE.md](NOTICE.md).
+License: [MIT](LICENSE). Credits: see [NOTICE.md](NOTICE.md).

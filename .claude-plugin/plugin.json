@@ -1,5 +1,6 @@
 {
   "name": "mockmate",
-  "version": "0.10.0",
-  "description": "Mock interviews built from questions candidates report being asked, with feedback and stronger sample answers."
+  "version": "0.10.1",
+  "description": "Mock interviews built from questions candidates report being asked, with feedback and stronger sample answers.",
+  "license": "MIT"
 }
