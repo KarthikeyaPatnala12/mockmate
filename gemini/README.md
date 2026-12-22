@@ -3,8 +3,10 @@
 ## Gemini CLI
 
 ```bash
-gemini skills install https://github.com/KarthikeyaPatnala12/mockmate.git --path skills/mock-interview
+gemini extensions install https://github.com/KarthikeyaPatnala12/mockmate
 ```
+
+Answer `y` if it asks you to trust the source.
 
 Then ask: "Give me a mock interview for a product manager role."
 

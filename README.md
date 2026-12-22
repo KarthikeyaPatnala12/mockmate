@@ -14,6 +14,24 @@ Practise job interviews with Claude, ChatGPT or Gemini. Send a job post or name 
 /plugin install mockmate@mockmate
 ```
 
+**Codex (OpenAI's command-line tool)**
+
+```bash
+codex plugin marketplace add KarthikeyaPatnala12/mockmate
+```
+
+```bash
+codex plugin add mockmate@mockmate
+```
+
+**Gemini CLI**
+
+```bash
+gemini extensions install https://github.com/KarthikeyaPatnala12/mockmate
+```
+
+The ChatGPT and Gemini apps cannot run these commands; see the links below.
+
 **Claude app (including Free)**
 
 1. Turn on code execution in **Settings > Capabilities**.
